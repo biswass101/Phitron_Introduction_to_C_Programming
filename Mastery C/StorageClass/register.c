@@ -1,0 +1,11 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main() {
+    register int x = 10;
+
+    printf("%d", x);
+
+    
+    return 0;
+}
